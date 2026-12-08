@@ -1,5 +1,7 @@
 # FengXiao (风小)
 
+![JEPA](https://img.shields.io/badge/Tag-JEPA-blue) ![Latent-Space-Prediction](https://img.shields.io/badge/Tag-Latent--Space--Prediction-blueviolet) ![CPU--Training](https://img.shields.io/badge/Tag-CPU--Training-green) ![AI--Alignment](https://img.shields.io/badge/Tag-AI--Alignment-orange) ![Mixture--of--Vector--Experts](https://img.shields.io/badge/Tag-Mixture--of--Vector--Experts-red)
+
 > A small experimental model based on the SP-JEPA architecture.
 > Character-level text prediction in vector space.
 
